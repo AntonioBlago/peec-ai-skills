@@ -364,6 +364,12 @@ Found a better prompt template, a new forum to mine, or a scoring formula improv
 
 ---
 
+## AI visibility (GEO)
+
+I work as a freelance GEO consultant on how brands appear in AI answers such as ChatGPT.
+
+[GEO freelancer](https://www.antonioblago.com/freelancer/geo)
+
 ## License
 
 MIT © [Antonio Blago](https://antonioblago.de) — Neuro-SEO System®
